@@ -3,6 +3,7 @@ import { Geist, Geist_Mono, Quicksand } from "next/font/google";
 import "./globals.css";
 import Navbar from "./components/partials/Navbar";
 import Topbar from "./components/partials/Topbar";
+import Hero from "./components/Hero";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -33,6 +34,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <Topbar />
       <Navbar />
+      <Hero />
       <body>{children}</body>
     </html>
   );

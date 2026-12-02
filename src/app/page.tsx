@@ -2,7 +2,7 @@ import React from "react";
 
 const page = () => {
   return (
-    <div className="text-2xl font-bold bg-black">
+    <div className="text-2xl font-bold">
       Anar Jigay - Story IT
       <p className="mt-4 text-base font-normal">
         Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa obcaecati
